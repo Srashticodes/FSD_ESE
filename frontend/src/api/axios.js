@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-  baseURL: 'https://fsd-ese-x51g.onrender.com'
+  baseURL: 'https://fsd-ese-x51g.onrender.com/api'
 });
 
 // Attach token to every request if available
